@@ -1,0 +1,8 @@
+The targeted emotions for the 15 videos are as follows:
+  0 3 2 1 4 3 1 4 2 0 2 0 3 4 1;
+representing respectively:
+  0-MVMA (Neutral);
+  1-HVHA (Happy);
+  2-LVHA (Fear);
+  3-LVLA (Sad);
+  4-HVLA (Relax)
